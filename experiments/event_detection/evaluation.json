@@ -19,20 +19,20 @@
     "min_samples_leaf": 20
   },
   "wearable_labels": {
-    "swallow": 154,
-    "cough": 5,
-    "talking": 14,
+    "swallow": 201,
+    "cough": 65,
+    "talking": 62,
     "throat_clear": 0
   },
   "throat_test_speakers": {
-    "accuracy": 0.8131,
+    "accuracy": 0.7955,
     "recall": {
-      "swallow": 0.9255,
-      "cough": 0.7467,
-      "talking": 0.8859,
-      "throat_clear": 0.5946
+      "swallow": 0.913,
+      "cough": 0.74,
+      "talking": 0.8709,
+      "throat_clear": 0.5541
     },
-    "balanced_accuracy": 0.7882,
+    "balanced_accuracy": 0.7695,
     "matrix": [
       [
         0,
@@ -42,72 +42,163 @@
         0
       ],
       [
-        3,
-        149,
-        9,
-        0,
+        1,
+        147,
+        12,
+        1,
         0
       ],
       [
-        6,
-        19,
-        112,
-        9,
-        4
-      ],
-      [
-        2,
-        14,
-        9,
-        295,
-        13
+        4,
+        17,
+        111,
+        12,
+        6
       ],
       [
         5,
-        1,
-        16,
+        12,
+        14,
+        290,
+        12
+      ],
+      [
+        7,
+        0,
+        21,
         38,
-        88
+        82
       ]
     ],
     "windows": 792
   },
   "throat_test_by_language": {
     "English": 0.8551,
-    "French": 0.8548,
-    "German": 0.7816,
-    "Korean": 0.805,
-    "Spanish": 0.7889
+    "French": 0.8226,
+    "German": 0.8107,
+    "Korean": 0.7676,
+    "Spanish": 0.7333
   },
   "wearable_lopo_throat_plus_wearable": {
     "pooled": {
       "found": {
         "cough": {
-          "labelled": 5,
-          "matched": 3,
+          "labelled": 65,
+          "matched": 62,
           "alerted_as": {},
           "iou": [
             0.842,
             0.921,
-            0.012
+            0.786,
+            0.75,
+            0.667,
+            0.656,
+            0.754,
+            0.697,
+            0.796,
+            0.667,
+            0.75,
+            0.451,
+            0.438,
+            0.583,
+            0.451,
+            0.333,
+            0.333,
+            0.475,
+            0.505,
+            0.75,
+            0.39,
+            0.583,
+            0.576,
+            0.104,
+            0.473,
+            0.773,
+            0.684,
+            0.702,
+            0.903,
+            0.817,
+            0.58,
+            0.727,
+            0.907,
+            0.679,
+            0.779,
+            0.791,
+            0.65,
+            0.685,
+            0.831,
+            0.807,
+            0.867,
+            0.783,
+            0.399,
+            0.237,
+            0.825,
+            0.826,
+            0.919,
+            0.826,
+            0.844,
+            0.962,
+            0.869,
+            0.842,
+            0.759,
+            0.806,
+            0.857,
+            0.764,
+            0.716,
+            0.123,
+            0.857,
+            0.725,
+            0.689,
+            0.46
           ]
         },
         "talking": {
-          "labelled": 14,
-          "matched": 9,
+          "labelled": 62,
+          "matched": 41,
           "alerted_as": {
-            "throat_clear": 4
+            "throat_clear": 5
           },
           "iou": [
             0.954,
-            0.37,
-            0.945,
-            0.95,
-            0.648,
-            0.855,
+            0.504,
+            0.567,
+            0.732,
+            0.672,
+            0.961,
+            0.693,
+            0.682,
+            0.952,
+            0.084,
+            0.972,
+            0.994,
+            0.562,
+            0.743,
+            0.73,
             0.885,
-            0.215,
-            0.661
+            0.829,
+            0.356,
+            0.552,
+            0.163,
+            0.937,
+            0.493,
+            0.688,
+            0.941,
+            0.791,
+            0.957,
+            0.297,
+            0.925,
+            0.978,
+            0.235,
+            0.684,
+            0.412,
+            0.948,
+            0.995,
+            0.977,
+            0.997,
+            0.941,
+            0.938,
+            0.926,
+            0.963,
+            0.946
           ]
         },
         "throat_clear": {
@@ -118,37 +209,64 @@
         }
       },
       "false_alerts": {
-        "cough": 13,
-        "talking": 15,
+        "cough": 19,
+        "talking": 35,
         "throat_clear": 4
       },
-      "false_alerts_during_swallows": 2,
-      "minutes": 28.0,
+      "false_alerts_during_swallows": 3,
+      "minutes": 47.07,
       "false_alerts_per_minute": {
-        "cough": 0.464,
-        "talking": 0.536,
-        "throat_clear": 0.143
+        "cough": 0.404,
+        "talking": 0.744,
+        "throat_clear": 0.085
       }
     },
     "by_participant": {
       "P01": {
         "found": {
           "cough": {
-            "labelled": 4,
-            "matched": 2,
+            "labelled": 26,
+            "matched": 23,
             "alerted_as": {},
             "iou": [
               0.842,
-              0.921
+              0.921,
+              0.786,
+              0.75,
+              0.667,
+              0.656,
+              0.754,
+              0.697,
+              0.796,
+              0.667,
+              0.75,
+              0.451,
+              0.438,
+              0.583,
+              0.451,
+              0.333,
+              0.333,
+              0.475,
+              0.505,
+              0.75,
+              0.39,
+              0.583,
+              0.576
             ]
           },
           "talking": {
-            "labelled": 4,
-            "matched": 2,
+            "labelled": 13,
+            "matched": 8,
             "alerted_as": {},
             "iou": [
               0.954,
-              0.37
+              0.504,
+              0.567,
+              0.732,
+              0.672,
+              0.961,
+              0.693,
+              0.682
             ]
           },
           "throat_clear": {
@@ -159,52 +277,52 @@
           }
         },
         "false_alerts": {
-          "cough": 8,
-          "talking": 5
+          "cough": 9,
+          "talking": 12
         },
         "false_alerts_during_swallows": 0,
-        "minutes": 8.0,
+        "minutes": 12.81,
         "false_alerts_per_minute": {
-          "cough": 1.0,
-          "talking": 0.625
+          "cough": 0.703,
+          "talking": 0.937
         },
         "windows": {
-          "accuracy": 0.7816,
+          "accuracy": 0.7339,
           "recall": {
-            "none": 0.8404,
-            "swallow": 0.4749,
-            "cough": 0.6429,
-            "talking": 0.2727
+            "none": 0.8523,
+            "swallow": 0.3432,
+            "cough": 0.6798,
+            "talking": 0.3608
           },
-          "balanced_accuracy": 0.5577,
+          "balanced_accuracy": 0.559,
           "matrix": [
             [
-              2443,
-              253,
-              79,
-              130,
-              2
+              3388,
+              209,
+              88,
+              286,
+              4
             ],
             [
-              207,
-              189,
+              438,
+              231,
               0,
-              2,
-              0
-            ],
-            [
-              6,
               4,
-              18,
+              0
+            ],
+            [
+              64,
+              17,
+              172,
               0,
               0
             ],
             [
-              63,
+              321,
               1,
-              0,
-              24,
-              0
+              8,
+              188,
+              3
             ],
             [
               0,
@@ -214,440 +332,62 @@
               0
             ]
           ],
-          "windows": 3421
+          "windows": 5422
         }
       },
       "P02": {
         "found": {
           "cough": {
-            "labelled": 1,
-            "matched": 1,
+            "labelled": 34,
+            "matched": 34,
             "alerted_as": {},
             "iou": [
-              0.012
-            ]
-          },
-          "talking": {
-            "labelled": 1,
-            "matched": 1,
-            "alerted_as": {},
-            "iou": [
-              0.945
-            ]
-          },
-          "throat_clear": {
-            "labelled": 0,
-            "matched": 0,
-            "alerted_as": {},
-            "iou": []
-          }
-        },
-        "false_alerts": {
-          "throat_clear": 4,
-          "cough": 4,
-          "talking": 2
-        },
-        "false_alerts_during_swallows": 0,
-        "minutes": 8.0,
-        "false_alerts_per_minute": {
-          "throat_clear": 0.5,
-          "cough": 0.5,
-          "talking": 0.25
-        },
-        "windows": {
-          "accuracy": 0.8717,
-          "recall": {
-            "none": 0.9451,
-            "swallow": 0.5637,
-            "cough": 0.1412,
-            "talking": 0.2929
-          },
-          "balanced_accuracy": 0.4857,
-          "matrix": [
-            [
-              3306,
-              47,
-              32,
-              91,
-              22
-            ],
-            [
-              161,
-              208,
-              0,
-              0,
-              0
-            ],
-            [
-              65,
-              6,
-              12,
-              1,
-              1
-            ],
-            [
-              99,
-              0,
-              0,
-              41,
-              0
-            ],
-            [
-              0,
-              0,
-              0,
-              0,
-              0
-            ]
-          ],
-          "windows": 4092
-        }
-      },
-      "P03": {
-        "found": {
-          "cough": {
-            "labelled": 0,
-            "matched": 0,
-            "alerted_as": {},
-            "iou": []
-          },
-          "talking": {
-            "labelled": 9,
-            "matched": 6,
-            "alerted_as": {
-              "throat_clear": 4
-            },
-            "iou": [
-              0.95,
-              0.648,
-              0.855,
-              0.885,
-              0.215,
-              0.661
-            ]
-          },
-          "throat_clear": {
-            "labelled": 0,
-            "matched": 0,
-            "alerted_as": {},
-            "iou": []
-          }
-        },
-        "false_alerts": {
-          "talking": 8,
-          "cough": 1
-        },
-        "false_alerts_during_swallows": 2,
-        "minutes": 12.0,
-        "false_alerts_per_minute": {
-          "talking": 0.667,
-          "cough": 0.083
-        },
-        "windows": {
-          "accuracy": 0.8728,
-          "recall": {
-            "none": 0.8876,
-            "swallow": 0.8585,
-            "talking": 0.4188
-          },
-          "balanced_accuracy": 0.7216,
-          "matrix": [
-            [
-              4706,
-              414,
-              9,
-              155,
-              18
-            ],
-            [
-              43,
-              358,
-              1,
-              14,
-              1
-            ],
-            [
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            [
-              12,
-              1,
-              0,
-              67,
-              80
-            ],
-            [
-              0,
-              0,
-              0,
-              0,
-              0
-            ]
-          ],
-          "windows": 5879
-        }
-      }
-    },
-    "threshold_sweep": {
-      "0.5": {
-        "found": {
-          "cough": {
-            "labelled": 5,
-            "matched": 3,
-            "alerted_as": {},
-            "iou": [
+              0.104,
+              0.473,
+              0.773,
+              0.684,
+              0.702,
+              0.903,
+              0.817,
+              0.58,
+              0.727,
+              0.907,
+              0.679,
+              0.779,
+              0.791,
+              0.65,
+              0.685,
+              0.831,
+              0.807,
+              0.867,
+              0.783,
+              0.399,
+              0.237,
+              0.825,
+              0.826,
+              0.919,
+              0.826,
+              0.844,
+              0.962,
+              0.869,
               0.842,
-              0.921,
-              0.012
+              0.759,
+              0.806,
+              0.857,
+              0.764,
+              0.716
             ]
           },
           "talking": {
-            "labelled": 14,
-            "matched": 9,
-            "alerted_as": {
-              "throat_clear": 4
-            },
-            "iou": [
-              0.954,
-              0.37,
-              0.945,
-              0.95,
-              0.648,
-              0.855,
-              0.885,
-              0.215,
-              0.661
-            ]
-          },
-          "throat_clear": {
-            "labelled": 0,
-            "matched": 0,
-            "alerted_as": {},
-            "iou": []
-          }
-        },
-        "false_alerts": {
-          "cough": 13,
-          "talking": 15,
-          "throat_clear": 4
-        },
-        "false_alerts_during_swallows": 2,
-        "minutes": 28.0,
-        "false_alerts_per_minute": {
-          "cough": 0.464,
-          "talking": 0.536,
-          "throat_clear": 0.143
-        }
-      },
-      "0.6": {
-        "found": {
-          "cough": {
-            "labelled": 5,
-            "matched": 3,
+            "labelled": 6,
+            "matched": 5,
             "alerted_as": {},
             "iou": [
-              0.842,
-              0.921,
-              0.012
-            ]
-          },
-          "talking": {
-            "labelled": 14,
-            "matched": 7,
-            "alerted_as": {
-              "throat_clear": 5
-            },
-            "iou": [
-              0.954,
-              0.504,
-              0.945,
-              0.742,
-              0.215,
-              0.855,
-              0.885
-            ]
-          },
-          "throat_clear": {
-            "labelled": 0,
-            "matched": 0,
-            "alerted_as": {},
-            "iou": []
-          }
-        },
-        "false_alerts": {
-          "cough": 12,
-          "talking": 12,
-          "throat_clear": 4
-        },
-        "false_alerts_during_swallows": 1,
-        "minutes": 28.0,
-        "false_alerts_per_minute": {
-          "cough": 0.429,
-          "talking": 0.429,
-          "throat_clear": 0.143
-        }
-      },
-      "0.7": {
-        "found": {
-          "cough": {
-            "labelled": 5,
-            "matched": 3,
-            "alerted_as": {},
-            "iou": [
-              0.842,
-              0.921,
-              0.012
-            ]
-          },
-          "talking": {
-            "labelled": 14,
-            "matched": 4,
-            "alerted_as": {
-              "throat_clear": 5
-            },
-            "iou": [
-              0.954,
-              0.945,
-              0.742,
-              0.855
-            ]
-          },
-          "throat_clear": {
-            "labelled": 0,
-            "matched": 0,
-            "alerted_as": {},
-            "iou": []
-          }
-        },
-        "false_alerts": {
-          "cough": 10,
-          "talking": 11,
-          "throat_clear": 3
-        },
-        "false_alerts_during_swallows": 1,
-        "minutes": 28.0,
-        "false_alerts_per_minute": {
-          "cough": 0.357,
-          "talking": 0.393,
-          "throat_clear": 0.107
-        }
-      },
-      "0.8": {
-        "found": {
-          "cough": {
-            "labelled": 5,
-            "matched": 3,
-            "alerted_as": {},
-            "iou": [
-              0.842,
-              0.921,
-              0.012
-            ]
-          },
-          "talking": {
-            "labelled": 14,
-            "matched": 4,
-            "alerted_as": {
-              "throat_clear": 5
-            },
-            "iou": [
-              0.872,
-              0.636,
-              0.714,
-              0.855
-            ]
-          },
-          "throat_clear": {
-            "labelled": 0,
-            "matched": 0,
-            "alerted_as": {},
-            "iou": []
-          }
-        },
-        "false_alerts": {
-          "cough": 8,
-          "talking": 8,
-          "throat_clear": 3
-        },
-        "false_alerts_during_swallows": 0,
-        "minutes": 28.0,
-        "false_alerts_per_minute": {
-          "cough": 0.286,
-          "talking": 0.286,
-          "throat_clear": 0.107
-        }
-      }
-    }
-  },
-  "wearable_lopo_throat_only": {
-    "pooled": {
-      "found": {
-        "cough": {
-          "labelled": 5,
-          "matched": 4,
-          "alerted_as": {},
-          "iou": [
-            0.107,
-            0.557,
-            0.528,
-            0.012
-          ]
-        },
-        "talking": {
-          "labelled": 14,
-          "matched": 3,
-          "alerted_as": {
-            "throat_clear": 7
-          },
-          "iou": [
-            0.102,
-            0.879,
-            0.895
-          ]
-        },
-        "throat_clear": {
-          "labelled": 0,
-          "matched": 0,
-          "alerted_as": {},
-          "iou": []
-        }
-      },
-      "false_alerts": {
-        "cough": 9,
-        "talking": 5,
-        "throat_clear": 9
-      },
-      "false_alerts_during_swallows": 3,
-      "minutes": 28.0,
-      "false_alerts_per_minute": {
-        "cough": 0.321,
-        "talking": 0.179,
-        "throat_clear": 0.321
-      }
-    },
-    "by_participant": {
-      "P01": {
-        "found": {
-          "cough": {
-            "labelled": 4,
-            "matched": 3,
-            "alerted_as": {},
-            "iou": [
-              0.107,
-              0.557,
-              0.528
-            ]
-          },
-          "talking": {
-            "labelled": 4,
-            "matched": 1,
-            "alerted_as": {},
-            "iou": [
-              0.102
+              0.952,
+              0.084,
+              0.972,
+              0.994,
+              0.562
             ]
           },
           "throat_clear": {
@@ -659,51 +399,53 @@
         },
         "false_alerts": {
           "cough": 5,
-          "talking": 2
+          "throat_clear": 3,
+          "talking": 6
         },
         "false_alerts_during_swallows": 0,
-        "minutes": 8.0,
+        "minutes": 14.26,
         "false_alerts_per_minute": {
-          "cough": 0.625,
-          "talking": 0.25
+          "cough": 0.351,
+          "throat_clear": 0.21,
+          "talking": 0.421
         },
         "windows": {
-          "accuracy": 0.7945,
+          "accuracy": 0.8698,
           "recall": {
-            "none": 0.9274,
-            "swallow": 0.0226,
-            "cough": 0.3214,
-            "talking": 0.0455
+            "none": 0.9086,
+            "swallow": 0.5342,
+            "cough": 0.7585,
+            "talking": 0.8877
           },
-          "balanced_accuracy": 0.3292,
+          "balanced_accuracy": 0.7722,
           "matrix": [
             [
-              2696,
-              98,
-              49,
-              59,
-              5
+              4933,
+              176,
+              101,
+              195,
+              24
             ],
             [
-              384,
-              9,
-              0,
-              5,
-              0
-            ],
-            [
-              15,
-              3,
-              9,
+              250,
+              289,
+              1,
               1,
               0
             ],
             [
-              84,
+              55,
+              17,
+              267,
+              6,
+              7
+            ],
+            [
+              59,
+              1,
               0,
-              0,
-              4,
-              0
+              498,
+              3
             ],
             [
               0,
@@ -713,25 +455,1022 @@
               0
             ]
           ],
-          "windows": 3421
+          "windows": 6883
+        }
+      },
+      "P03": {
+        "found": {
+          "cough": {
+            "labelled": 5,
+            "matched": 5,
+            "alerted_as": {},
+            "iou": [
+              0.123,
+              0.857,
+              0.725,
+              0.689,
+              0.46
+            ]
+          },
+          "talking": {
+            "labelled": 43,
+            "matched": 28,
+            "alerted_as": {
+              "throat_clear": 5
+            },
+            "iou": [
+              0.743,
+              0.73,
+              0.885,
+              0.829,
+              0.356,
+              0.552,
+              0.163,
+              0.937,
+              0.493,
+              0.688,
+              0.941,
+              0.791,
+              0.957,
+              0.297,
+              0.925,
+              0.978,
+              0.235,
+              0.684,
+              0.412,
+              0.948,
+              0.995,
+              0.977,
+              0.997,
+              0.941,
+              0.938,
+              0.926,
+              0.963,
+              0.946
+            ]
+          },
+          "throat_clear": {
+            "labelled": 0,
+            "matched": 0,
+            "alerted_as": {},
+            "iou": []
+          }
+        },
+        "false_alerts": {
+          "throat_clear": 1,
+          "talking": 17,
+          "cough": 5
+        },
+        "false_alerts_during_swallows": 3,
+        "minutes": 20.0,
+        "false_alerts_per_minute": {
+          "throat_clear": 0.05,
+          "talking": 0.85,
+          "cough": 0.25
+        },
+        "windows": {
+          "accuracy": 0.8035,
+          "recall": {
+            "none": 0.8282,
+            "swallow": 0.8896,
+            "cough": 0.6444,
+            "talking": 0.6819
+          },
+          "balanced_accuracy": 0.761,
+          "matrix": [
+            [
+              6321,
+              838,
+              73,
+              386,
+              14
+            ],
+            [
+              34,
+              403,
+              1,
+              15,
+              0
+            ],
+            [
+              13,
+              1,
+              29,
+              1,
+              1
+            ],
+            [
+              490,
+              12,
+              5,
+              1239,
+              71
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "windows": 9947
+        }
+      }
+    },
+    "threshold_sweep": {
+      "0.5": {
+        "found": {
+          "cough": {
+            "labelled": 65,
+            "matched": 62,
+            "alerted_as": {},
+            "iou": [
+              0.842,
+              0.921,
+              0.786,
+              0.75,
+              0.667,
+              0.656,
+              0.754,
+              0.697,
+              0.796,
+              0.667,
+              0.75,
+              0.451,
+              0.438,
+              0.583,
+              0.451,
+              0.333,
+              0.333,
+              0.475,
+              0.505,
+              0.75,
+              0.39,
+              0.583,
+              0.576,
+              0.104,
+              0.473,
+              0.773,
+              0.684,
+              0.702,
+              0.903,
+              0.817,
+              0.58,
+              0.727,
+              0.907,
+              0.679,
+              0.779,
+              0.791,
+              0.65,
+              0.685,
+              0.831,
+              0.807,
+              0.867,
+              0.783,
+              0.399,
+              0.237,
+              0.825,
+              0.826,
+              0.919,
+              0.826,
+              0.844,
+              0.962,
+              0.869,
+              0.842,
+              0.759,
+              0.806,
+              0.857,
+              0.764,
+              0.716,
+              0.123,
+              0.857,
+              0.725,
+              0.689,
+              0.46
+            ]
+          },
+          "talking": {
+            "labelled": 62,
+            "matched": 41,
+            "alerted_as": {
+              "throat_clear": 5
+            },
+            "iou": [
+              0.954,
+              0.504,
+              0.567,
+              0.732,
+              0.672,
+              0.961,
+              0.693,
+              0.682,
+              0.952,
+              0.084,
+              0.972,
+              0.994,
+              0.562,
+              0.743,
+              0.73,
+              0.885,
+              0.829,
+              0.356,
+              0.552,
+              0.163,
+              0.937,
+              0.493,
+              0.688,
+              0.941,
+              0.791,
+              0.957,
+              0.297,
+              0.925,
+              0.978,
+              0.235,
+              0.684,
+              0.412,
+              0.948,
+              0.995,
+              0.977,
+              0.997,
+              0.941,
+              0.938,
+              0.926,
+              0.963,
+              0.946
+            ]
+          },
+          "throat_clear": {
+            "labelled": 0,
+            "matched": 0,
+            "alerted_as": {},
+            "iou": []
+          }
+        },
+        "false_alerts": {
+          "cough": 19,
+          "talking": 35,
+          "throat_clear": 4
+        },
+        "false_alerts_during_swallows": 3,
+        "minutes": 47.07,
+        "false_alerts_per_minute": {
+          "cough": 0.404,
+          "talking": 0.744,
+          "throat_clear": 0.085
+        }
+      },
+      "0.6": {
+        "found": {
+          "cough": {
+            "labelled": 65,
+            "matched": 61,
+            "alerted_as": {},
+            "iou": [
+              0.842,
+              0.921,
+              0.786,
+              0.75,
+              0.667,
+              0.656,
+              0.754,
+              0.697,
+              0.796,
+              0.667,
+              0.75,
+              0.451,
+              0.438,
+              0.583,
+              0.451,
+              0.333,
+              0.333,
+              0.475,
+              0.505,
+              0.75,
+              0.39,
+              0.583,
+              0.576,
+              0.104,
+              0.473,
+              0.773,
+              0.684,
+              0.702,
+              0.903,
+              0.817,
+              0.58,
+              0.727,
+              0.907,
+              0.679,
+              0.779,
+              0.791,
+              0.831,
+              0.685,
+              0.831,
+              0.807,
+              0.867,
+              0.783,
+              0.399,
+              0.237,
+              0.825,
+              0.826,
+              0.919,
+              0.826,
+              0.844,
+              0.962,
+              0.869,
+              0.842,
+              0.759,
+              0.806,
+              0.857,
+              0.764,
+              0.716,
+              0.123,
+              0.857,
+              0.689,
+              0.46
+            ]
+          },
+          "talking": {
+            "labelled": 62,
+            "matched": 39,
+            "alerted_as": {
+              "cough": 1,
+              "throat_clear": 5
+            },
+            "iou": [
+              0.954,
+              0.504,
+              0.561,
+              0.657,
+              0.549,
+              0.961,
+              0.401,
+              0.945,
+              0.084,
+              0.972,
+              0.994,
+              0.562,
+              0.485,
+              0.231,
+              0.73,
+              0.701,
+              0.967,
+              0.806,
+              0.163,
+              0.937,
+              0.493,
+              0.667,
+              0.887,
+              0.791,
+              0.957,
+              0.27,
+              0.925,
+              0.95,
+              0.492,
+              0.42,
+              0.948,
+              0.995,
+              0.977,
+              0.989,
+              0.941,
+              0.947,
+              0.915,
+              0.963,
+              0.946
+            ]
+          },
+          "throat_clear": {
+            "labelled": 0,
+            "matched": 0,
+            "alerted_as": {},
+            "iou": []
+          }
+        },
+        "false_alerts": {
+          "cough": 16,
+          "throat_clear": 5,
+          "talking": 31
+        },
+        "false_alerts_during_swallows": 2,
+        "minutes": 47.07,
+        "false_alerts_per_minute": {
+          "cough": 0.34,
+          "throat_clear": 0.106,
+          "talking": 0.659
+        }
+      },
+      "0.7": {
+        "found": {
+          "cough": {
+            "labelled": 65,
+            "matched": 60,
+            "alerted_as": {},
+            "iou": [
+              0.842,
+              0.921,
+              0.786,
+              0.75,
+              0.667,
+              0.656,
+              0.754,
+              0.697,
+              0.796,
+              0.667,
+              0.75,
+              0.451,
+              0.438,
+              0.583,
+              0.451,
+              0.333,
+              0.333,
+              0.475,
+              0.505,
+              0.75,
+              0.39,
+              0.583,
+              0.576,
+              0.104,
+              0.473,
+              0.773,
+              0.684,
+              0.702,
+              0.903,
+              0.817,
+              0.58,
+              0.727,
+              0.907,
+              0.679,
+              0.779,
+              0.791,
+              0.831,
+              0.685,
+              0.831,
+              0.807,
+              0.75,
+              0.783,
+              0.399,
+              0.257,
+              0.825,
+              0.826,
+              0.919,
+              0.826,
+              0.844,
+              0.962,
+              0.869,
+              0.842,
+              0.759,
+              0.806,
+              0.857,
+              0.764,
+              0.716,
+              0.857,
+              0.689,
+              0.46
+            ]
+          },
+          "talking": {
+            "labelled": 62,
+            "matched": 36,
+            "alerted_as": {
+              "cough": 1,
+              "throat_clear": 6
+            },
+            "iou": [
+              0.954,
+              0.504,
+              0.424,
+              0.201,
+              0.945,
+              0.084,
+              0.972,
+              0.994,
+              0.562,
+              0.485,
+              0.272,
+              0.73,
+              0.669,
+              0.967,
+              0.806,
+              0.684,
+              0.937,
+              0.493,
+              0.667,
+              0.65,
+              0.664,
+              0.957,
+              0.27,
+              0.925,
+              0.95,
+              0.412,
+              0.392,
+              0.948,
+              0.983,
+              0.899,
+              0.989,
+              0.941,
+              0.947,
+              0.904,
+              0.963,
+              0.946
+            ]
+          },
+          "throat_clear": {
+            "labelled": 0,
+            "matched": 0,
+            "alerted_as": {},
+            "iou": []
+          }
+        },
+        "false_alerts": {
+          "cough": 15,
+          "throat_clear": 2,
+          "talking": 26
+        },
+        "false_alerts_during_swallows": 0,
+        "minutes": 47.07,
+        "false_alerts_per_minute": {
+          "cough": 0.319,
+          "throat_clear": 0.042,
+          "talking": 0.552
+        }
+      },
+      "0.8": {
+        "found": {
+          "cough": {
+            "labelled": 65,
+            "matched": 59,
+            "alerted_as": {},
+            "iou": [
+              0.842,
+              0.921,
+              0.786,
+              0.75,
+              0.667,
+              0.656,
+              0.582,
+              0.697,
+              0.796,
+              0.667,
+              0.75,
+              0.451,
+              0.438,
+              0.583,
+              0.451,
+              0.333,
+              0.333,
+              0.475,
+              0.505,
+              0.75,
+              0.39,
+              0.583,
+              0.576,
+              0.104,
+              0.473,
+              0.773,
+              0.684,
+              0.702,
+              0.62,
+              0.817,
+              0.58,
+              0.727,
+              0.907,
+              0.679,
+              0.791,
+              0.831,
+              0.685,
+              0.831,
+              0.807,
+              0.75,
+              0.783,
+              0.237,
+              0.257,
+              0.825,
+              0.826,
+              0.919,
+              0.826,
+              0.844,
+              0.962,
+              0.869,
+              0.842,
+              0.759,
+              0.806,
+              0.857,
+              0.764,
+              0.358,
+              0.75,
+              0.689,
+              0.46
+            ]
+          },
+          "talking": {
+            "labelled": 62,
+            "matched": 31,
+            "alerted_as": {
+              "throat_clear": 4
+            },
+            "iou": [
+              0.954,
+              0.504,
+              0.945,
+              0.087,
+              0.972,
+              0.997,
+              0.557,
+              0.143,
+              0.728,
+              0.265,
+              0.684,
+              0.916,
+              0.851,
+              0.667,
+              0.65,
+              0.664,
+              0.633,
+              0.218,
+              0.925,
+              0.95,
+              0.332,
+              0.392,
+              0.936,
+              0.983,
+              0.899,
+              0.982,
+              0.865,
+              0.917,
+              0.904,
+              0.963,
+              0.216
+            ]
+          },
+          "throat_clear": {
+            "labelled": 0,
+            "matched": 0,
+            "alerted_as": {},
+            "iou": []
+          }
+        },
+        "false_alerts": {
+          "cough": 14,
+          "talking": 25,
+          "throat_clear": 1
+        },
+        "false_alerts_during_swallows": 0,
+        "minutes": 47.07,
+        "false_alerts_per_minute": {
+          "cough": 0.297,
+          "talking": 0.531,
+          "throat_clear": 0.021
+        }
+      }
+    }
+  },
+  "wearable_lopo_throat_only": {
+    "pooled": {
+      "found": {
+        "cough": {
+          "labelled": 65,
+          "matched": 44,
+          "alerted_as": {},
+          "iou": [
+            0.107,
+            0.557,
+            0.688,
+            0.083,
+            0.578,
+            0.819,
+            0.491,
+            0.333,
+            0.271,
+            0.329,
+            0.583,
+            0.333,
+            0.25,
+            0.238,
+            0.202,
+            0.083,
+            0.293,
+            0.417,
+            0.432,
+            0.012,
+            0.239,
+            0.411,
+            0.188,
+            0.193,
+            0.09,
+            0.348,
+            0.334,
+            0.133,
+            0.414,
+            0.205,
+            0.216,
+            0.385,
+            0.285,
+            0.13,
+            0.064,
+            0.207,
+            0.246,
+            0.514,
+            0.62,
+            0.604,
+            0.491,
+            0.121,
+            0.75,
+            0.242
+          ]
+        },
+        "talking": {
+          "labelled": 62,
+          "matched": 19,
+          "alerted_as": {
+            "throat_clear": 11
+          },
+          "iou": [
+            0.686,
+            0.616,
+            0.213,
+            0.12,
+            0.514,
+            0.597,
+            0.452,
+            0.667,
+            0.65,
+            0.651,
+            0.9,
+            0.376,
+            0.795,
+            0.988,
+            0.771,
+            0.396,
+            0.604,
+            0.612,
+            0.815
+          ]
+        },
+        "throat_clear": {
+          "labelled": 0,
+          "matched": 0,
+          "alerted_as": {},
+          "iou": []
+        }
+      },
+      "false_alerts": {
+        "throat_clear": 11,
+        "cough": 14,
+        "talking": 8
+      },
+      "false_alerts_during_swallows": 3,
+      "minutes": 47.07,
+      "false_alerts_per_minute": {
+        "throat_clear": 0.234,
+        "cough": 0.297,
+        "talking": 0.17
+      }
+    },
+    "by_participant": {
+      "P01": {
+        "found": {
+          "cough": {
+            "labelled": 26,
+            "matched": 19,
+            "alerted_as": {},
+            "iou": [
+              0.107,
+              0.557,
+              0.688,
+              0.083,
+              0.578,
+              0.819,
+              0.491,
+              0.333,
+              0.271,
+              0.329,
+              0.583,
+              0.333,
+              0.25,
+              0.238,
+              0.202,
+              0.083,
+              0.293,
+              0.417,
+              0.432
+            ]
+          },
+          "talking": {
+            "labelled": 13,
+            "matched": 0,
+            "alerted_as": {},
+            "iou": []
+          },
+          "throat_clear": {
+            "labelled": 0,
+            "matched": 0,
+            "alerted_as": {},
+            "iou": []
+          }
+        },
+        "false_alerts": {
+          "throat_clear": 1,
+          "cough": 7
+        },
+        "false_alerts_during_swallows": 0,
+        "minutes": 12.81,
+        "false_alerts_per_minute": {
+          "throat_clear": 0.078,
+          "cough": 0.547
+        },
+        "windows": {
+          "accuracy": 0.7241,
+          "recall": {
+            "none": 0.9555,
+            "swallow": 0.0089,
+            "cough": 0.3636,
+            "talking": 0.0576
+          },
+          "balanced_accuracy": 0.3464,
+          "matrix": [
+            [
+              3798,
+              71,
+              40,
+              60,
+              6
+            ],
+            [
+              666,
+              6,
+              0,
+              1,
+              0
+            ],
+            [
+              155,
+              6,
+              92,
+              0,
+              0
+            ],
+            [
+              488,
+              0,
+              1,
+              30,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "windows": 5422
         }
       },
       "P02": {
         "found": {
           "cough": {
-            "labelled": 1,
-            "matched": 1,
+            "labelled": 34,
+            "matched": 24,
             "alerted_as": {},
             "iou": [
-              0.012
+              0.012,
+              0.239,
+              0.411,
+              0.188,
+              0.193,
+              0.09,
+              0.348,
+              0.334,
+              0.133,
+              0.414,
+              0.205,
+              0.216,
+              0.385,
+              0.285,
+              0.13,
+              0.064,
+              0.207,
+              0.246,
+              0.514,
+              0.62,
+              0.604,
+              0.491,
+              0.121,
+              0.75
             ]
           },
           "talking": {
-            "labelled": 1,
+            "labelled": 6,
+            "matched": 4,
+            "alerted_as": {},
+            "iou": [
+              0.686,
+              0.616,
+              0.213,
+              0.12
+            ]
+          },
+          "throat_clear": {
+            "labelled": 0,
+            "matched": 0,
+            "alerted_as": {},
+            "iou": []
+          }
+        },
+        "false_alerts": {
+          "cough": 6,
+          "throat_clear": 6,
+          "talking": 1
+        },
+        "false_alerts_during_swallows": 0,
+        "minutes": 14.26,
+        "false_alerts_per_minute": {
+          "cough": 0.421,
+          "throat_clear": 0.421,
+          "talking": 0.07
+        },
+        "windows": {
+          "accuracy": 0.7963,
+          "recall": {
+            "none": 0.9786,
+            "swallow": 0.0037,
+            "cough": 0.267,
+            "talking": 0.1283
+          },
+          "balanced_accuracy": 0.3444,
+          "matrix": [
+            [
+              5313,
+              13,
+              33,
+              34,
+              36
+            ],
+            [
+              539,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              252,
+              0,
+              94,
+              0,
+              6
+            ],
+            [
+              485,
+              0,
+              0,
+              72,
+              4
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "windows": 6883
+        }
+      },
+      "P03": {
+        "found": {
+          "cough": {
+            "labelled": 5,
             "matched": 1,
             "alerted_as": {},
             "iou": [
-              0.879
+              0.242
+            ]
+          },
+          "talking": {
+            "labelled": 43,
+            "matched": 15,
+            "alerted_as": {
+              "throat_clear": 11
+            },
+            "iou": [
+              0.514,
+              0.597,
+              0.452,
+              0.667,
+              0.65,
+              0.651,
+              0.9,
+              0.376,
+              0.795,
+              0.988,
+              0.771,
+              0.396,
+              0.604,
+              0.612,
+              0.815
             ]
           },
           "throat_clear": {
@@ -743,53 +1482,53 @@
         },
         "false_alerts": {
           "throat_clear": 4,
-          "cough": 4,
-          "talking": 1
+          "talking": 7,
+          "cough": 1
         },
-        "false_alerts_during_swallows": 0,
-        "minutes": 8.0,
+        "false_alerts_during_swallows": 3,
+        "minutes": 20.0,
         "false_alerts_per_minute": {
-          "throat_clear": 0.5,
-          "cough": 0.5,
-          "talking": 0.125
+          "throat_clear": 0.2,
+          "talking": 0.35,
+          "cough": 0.05
         },
         "windows": {
-          "accuracy": 0.8409,
+          "accuracy": 0.7979,
           "recall": {
-            "none": 0.9731,
-            "swallow": 0.0027,
-            "cough": 0.1059,
-            "talking": 0.1929
+            "none": 0.9734,
+            "swallow": 0.0817,
+            "cough": 0.1333,
+            "talking": 0.2559
           },
-          "balanced_accuracy": 0.3187,
+          "balanced_accuracy": 0.3611,
           "matrix": [
             [
-              3404,
+              7429,
+              29,
+              5,
+              153,
+              16
+            ],
+            [
+              404,
+              37,
+              2,
+              2,
+              8
+            ],
+            [
+              38,
+              0,
               6,
-              22,
-              43,
-              23
-            ],
-            [
-              368,
-              1,
               0,
-              0,
-              0
-            ],
-            [
-              74,
-              1,
-              9,
-              1,
-              0
-            ],
-            [
-              112,
-              0,
-              0,
-              27,
               1
+            ],
+            [
+              1250,
+              9,
+              4,
+              465,
+              89
             ],
             [
               0,
@@ -799,25 +1538,268 @@
               0
             ]
           ],
-          "windows": 4092
+          "windows": 9947
         }
-      },
-      "P03": {
+      }
+    },
+    "threshold_sweep": {
+      "0.5": {
         "found": {
           "cough": {
+            "labelled": 65,
+            "matched": 44,
+            "alerted_as": {},
+            "iou": [
+              0.107,
+              0.557,
+              0.688,
+              0.083,
+              0.578,
+              0.819,
+              0.491,
+              0.333,
+              0.271,
+              0.329,
+              0.583,
+              0.333,
+              0.25,
+              0.238,
+              0.202,
+              0.083,
+              0.293,
+              0.417,
+              0.432,
+              0.012,
+              0.239,
+              0.411,
+              0.188,
+              0.193,
+              0.09,
+              0.348,
+              0.334,
+              0.133,
+              0.414,
+              0.205,
+              0.216,
+              0.385,
+              0.285,
+              0.13,
+              0.064,
+              0.207,
+              0.246,
+              0.514,
+              0.62,
+              0.604,
+              0.491,
+              0.121,
+              0.75,
+              0.242
+            ]
+          },
+          "talking": {
+            "labelled": 62,
+            "matched": 19,
+            "alerted_as": {
+              "throat_clear": 11
+            },
+            "iou": [
+              0.686,
+              0.616,
+              0.213,
+              0.12,
+              0.514,
+              0.597,
+              0.452,
+              0.667,
+              0.65,
+              0.651,
+              0.9,
+              0.376,
+              0.795,
+              0.988,
+              0.771,
+              0.396,
+              0.604,
+              0.612,
+              0.815
+            ]
+          },
+          "throat_clear": {
             "labelled": 0,
             "matched": 0,
             "alerted_as": {},
             "iou": []
+          }
+        },
+        "false_alerts": {
+          "throat_clear": 11,
+          "cough": 14,
+          "talking": 8
+        },
+        "false_alerts_during_swallows": 3,
+        "minutes": 47.07,
+        "false_alerts_per_minute": {
+          "throat_clear": 0.234,
+          "cough": 0.297,
+          "talking": 0.17
+        }
+      },
+      "0.6": {
+        "found": {
+          "cough": {
+            "labelled": 65,
+            "matched": 38,
+            "alerted_as": {},
+            "iou": [
+              0.107,
+              0.557,
+              0.688,
+              0.083,
+              0.578,
+              0.819,
+              0.491,
+              0.333,
+              0.329,
+              0.583,
+              0.333,
+              0.25,
+              0.238,
+              0.202,
+              0.293,
+              0.417,
+              0.432,
+              0.012,
+              0.239,
+              0.411,
+              0.193,
+              0.348,
+              0.334,
+              0.133,
+              0.414,
+              0.205,
+              0.216,
+              0.385,
+              0.285,
+              0.064,
+              0.207,
+              0.246,
+              0.514,
+              0.62,
+              0.604,
+              0.491,
+              0.121,
+              0.75
+            ]
           },
           "talking": {
-            "labelled": 9,
-            "matched": 1,
+            "labelled": 62,
+            "matched": 17,
             "alerted_as": {
               "throat_clear": 7
             },
             "iou": [
-              0.895
+              0.514,
+              0.503,
+              0.514,
+              0.597,
+              0.452,
+              0.667,
+              0.65,
+              0.651,
+              0.9,
+              0.59,
+              0.376,
+              0.795,
+              0.988,
+              0.665,
+              0.312,
+              0.604,
+              0.815
+            ]
+          },
+          "throat_clear": {
+            "labelled": 0,
+            "matched": 0,
+            "alerted_as": {},
+            "iou": []
+          }
+        },
+        "false_alerts": {
+          "throat_clear": 8,
+          "cough": 12,
+          "talking": 7
+        },
+        "false_alerts_during_swallows": 1,
+        "minutes": 47.07,
+        "false_alerts_per_minute": {
+          "throat_clear": 0.17,
+          "cough": 0.255,
+          "talking": 0.149
+        }
+      },
+      "0.7": {
+        "found": {
+          "cough": {
+            "labelled": 65,
+            "matched": 33,
+            "alerted_as": {},
+            "iou": [
+              0.107,
+              0.557,
+              0.688,
+              0.083,
+              0.578,
+              0.819,
+              0.491,
+              0.333,
+              0.329,
+              0.583,
+              0.333,
+              0.25,
+              0.238,
+              0.202,
+              0.293,
+              0.417,
+              0.432,
+              0.012,
+              0.411,
+              0.193,
+              0.348,
+              0.334,
+              0.133,
+              0.414,
+              0.205,
+              0.216,
+              0.285,
+              0.514,
+              0.62,
+              0.604,
+              0.491,
+              0.121,
+              0.75
+            ]
+          },
+          "talking": {
+            "labelled": 62,
+            "matched": 14,
+            "alerted_as": {
+              "throat_clear": 7
+            },
+            "iou": [
+              0.057,
+              0.514,
+              0.597,
+              0.439,
+              0.667,
+              0.65,
+              0.651,
+              0.9,
+              0.602,
+              0.376,
+              0.795,
+              0.988,
+              0.215,
+              0.815
             ]
           },
           "throat_clear": {
@@ -829,217 +1811,68 @@
         },
         "false_alerts": {
           "throat_clear": 5,
-          "talking": 2
+          "cough": 12,
+          "talking": 6
         },
-        "false_alerts_during_swallows": 3,
-        "minutes": 12.0,
+        "false_alerts_during_swallows": 0,
+        "minutes": 47.07,
         "false_alerts_per_minute": {
-          "throat_clear": 0.417,
-          "talking": 0.167
-        },
-        "windows": {
-          "accuracy": 0.8968,
-          "recall": {
-            "none": 0.9811,
-            "swallow": 0.0863,
-            "talking": 0.2125
-          },
-          "balanced_accuracy": 0.4266,
-          "matrix": [
-            [
-              5202,
-              15,
-              1,
-              70,
-              14
-            ],
-            [
-              367,
-              36,
-              2,
-              6,
-              6
-            ],
-            [
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            [
-              34,
-              0,
-              0,
-              34,
-              92
-            ],
-            [
-              0,
-              0,
-              0,
-              0,
-              0
-            ]
-          ],
-          "windows": 5879
-        }
-      }
-    },
-    "threshold_sweep": {
-      "0.5": {
-        "found": {
-          "cough": {
-            "labelled": 5,
-            "matched": 4,
-            "alerted_as": {},
-            "iou": [
-              0.107,
-              0.557,
-              0.528,
-              0.012
-            ]
-          },
-          "talking": {
-            "labelled": 14,
-            "matched": 3,
-            "alerted_as": {
-              "throat_clear": 7
-            },
-            "iou": [
-              0.102,
-              0.879,
-              0.895
-            ]
-          },
-          "throat_clear": {
-            "labelled": 0,
-            "matched": 0,
-            "alerted_as": {},
-            "iou": []
-          }
-        },
-        "false_alerts": {
-          "cough": 9,
-          "talking": 5,
-          "throat_clear": 9
-        },
-        "false_alerts_during_swallows": 3,
-        "minutes": 28.0,
-        "false_alerts_per_minute": {
-          "cough": 0.321,
-          "talking": 0.179,
-          "throat_clear": 0.321
-        }
-      },
-      "0.6": {
-        "found": {
-          "cough": {
-            "labelled": 5,
-            "matched": 4,
-            "alerted_as": {},
-            "iou": [
-              0.107,
-              0.557,
-              0.528,
-              0.012
-            ]
-          },
-          "talking": {
-            "labelled": 14,
-            "matched": 3,
-            "alerted_as": {
-              "throat_clear": 6
-            },
-            "iou": [
-              0.102,
-              0.879,
-              0.895
-            ]
-          },
-          "throat_clear": {
-            "labelled": 0,
-            "matched": 0,
-            "alerted_as": {},
-            "iou": []
-          }
-        },
-        "false_alerts": {
-          "cough": 11,
-          "throat_clear": 8,
-          "talking": 3
-        },
-        "false_alerts_during_swallows": 2,
-        "minutes": 28.0,
-        "false_alerts_per_minute": {
-          "cough": 0.393,
-          "throat_clear": 0.286,
-          "talking": 0.107
-        }
-      },
-      "0.7": {
-        "found": {
-          "cough": {
-            "labelled": 5,
-            "matched": 3,
-            "alerted_as": {},
-            "iou": [
-              0.107,
-              0.557,
-              0.528
-            ]
-          },
-          "talking": {
-            "labelled": 14,
-            "matched": 2,
-            "alerted_as": {
-              "throat_clear": 6
-            },
-            "iou": [
-              0.85,
-              0.895
-            ]
-          },
-          "throat_clear": {
-            "labelled": 0,
-            "matched": 0,
-            "alerted_as": {},
-            "iou": []
-          }
-        },
-        "false_alerts": {
-          "cough": 11,
-          "throat_clear": 7,
-          "talking": 3
-        },
-        "false_alerts_during_swallows": 1,
-        "minutes": 28.0,
-        "false_alerts_per_minute": {
-          "cough": 0.393,
-          "throat_clear": 0.25,
-          "talking": 0.107
+          "throat_clear": 0.106,
+          "cough": 0.255,
+          "talking": 0.127
         }
       },
       "0.8": {
         "found": {
           "cough": {
-            "labelled": 5,
-            "matched": 2,
+            "labelled": 65,
+            "matched": 26,
             "alerted_as": {},
             "iou": [
               0.107,
-              0.557
+              0.557,
+              0.491,
+              0.578,
+              0.819,
+              0.328,
+              0.333,
+              0.329,
+              0.583,
+              0.333,
+              0.25,
+              0.238,
+              0.293,
+              0.417,
+              0.432,
+              0.193,
+              0.334,
+              0.414,
+              0.103,
+              0.216,
+              0.285,
+              0.62,
+              0.604,
+              0.491,
+              0.121,
+              0.75
             ]
           },
           "talking": {
-            "labelled": 14,
-            "matched": 2,
+            "labelled": 62,
+            "matched": 9,
             "alerted_as": {
               "throat_clear": 6
             },
             "iou": [
-              0.85,
-              0.895
+              0.057,
+              0.47,
+              0.821,
+              0.651,
+              0.886,
+              0.487,
+              0.376,
+              0.795,
+              0.954
             ]
           },
           "throat_clear": {
@@ -1050,31 +1883,31 @@
           }
         },
         "false_alerts": {
-          "cough": 9,
+          "cough": 11,
           "throat_clear": 3,
-          "talking": 2
+          "talking": 5
         },
         "false_alerts_during_swallows": 0,
-        "minutes": 28.0,
+        "minutes": 47.07,
         "false_alerts_per_minute": {
-          "cough": 0.321,
-          "throat_clear": 0.107,
-          "talking": 0.071
+          "cough": 0.234,
+          "throat_clear": 0.064,
+          "talking": 0.106
         }
       }
     }
   },
   "adaptation": {
-    "imu_rate": 904.594733575973,
-    "gain": 0.06999085305828927,
+    "imu_rate": 904.5313844840222,
+    "gain": 0.0718071866239665,
     "band_db": [
       12.0,
-      9.861777997426378,
-      6.364392943803107,
-      -1.8867704948118005,
-      5.195535963129023,
-      -5.478773901508286,
-      -5.559971505555439,
+      9.766711983379372,
+      6.075150164194901,
+      -2.075653932855171,
+      3.145712318976048,
+      -7.054358551560714,
+      -6.344800104369148,
       -12.0
     ],
     "calibrated_on": [

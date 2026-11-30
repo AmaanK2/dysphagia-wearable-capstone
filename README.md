@@ -29,8 +29,8 @@ Every score below is measured on a wearable participant the model never trained 
 | Swallows, wearable data only | 76% event F1, ~1.6 false alerts/min (original 14 sessions) |
 | **Swallows, wearable + adapted public data, with context (35/65, recommended)** | **92% event F1 with the exported model's tuned threshold, 0.74 false alerts/min; 85% nested** (plain 35/65 trees: 90% tuned, 87.5% nested). All 24 sessions, 201 swallows, scored only where swallows were fully labelled. [Study](experiments/public_domain_gap/README.md) |
 | Swallows, live in the app on new sessions | 37 of 38 swallows caught, 5 false alerts in 4 minutes |
-| Event intervals (start/end) | Median overlap with labelled swallows 0.65 (start ±0.15 s, end ±0.22 s); coughs 0.84, talking 0.86 |
-| Cough / talking / throat clear | 9/14 talking bouts and 3/5 coughs caught, ~1.1 false alerts/min; 81% accuracy on public test speakers. [Details](experiments/event_detection/README.md) |
+| Event intervals (start/end) | Median overlap with labelled swallows 0.65 (start ±0.15 s, end ±0.22 s); coughs 0.74, talking 0.83 |
+| Cough / talking / throat clear | 62/65 coughs and 41/62 talking bouts caught, ~1.2 false alerts/min; 80% accuracy on public test speakers. [Details](experiments/event_detection/README.md) |
 
 Swallow Studio also runs a **timed water swallow test** (swallows, ml/s, coughs) as a first screening step; see [swallow metrics](experiments/swallow_metrics/README.md). With 3 participants, differences of a few points are within noise. More participants, more varied swallows (water, food) and more labelled coughs and talking are the biggest next steps.
 
