@@ -100,7 +100,7 @@ In the frozen set, the alerts in unlabelled stretches look like weak swallows. B
 
 ## 4. Scoring only where swallows were fully labelled (current method)
 
-Labels match the observer's Space presses one to one in almost every session: only planned events were labelled. Each session now records which event types are fully labelled (`fully_labelled` in `Session.json`, set in the Review tab). Until it is set, swallows count as fully labelled only in dry-swallow sessions.
+Labels match the observer's Space presses one to one in almost every session: only planned events were labelled. Each session now records which event types are fully labelled (`fully_labelled` in `Session.json`). Until it is set, swallows count as fully labelled only in dry-swallow sessions.
 
 In other sessions, training uses only the labelled swallows and the labelled coughs and talking. Scoring counts every labelled swallow (missed or caught), but counts false alerts only inside labelled coughs and talking. The alert threshold is chosen the same way.
 
@@ -123,7 +123,7 @@ The context model ranks windows better: with the best threshold in hindsight it 
 ## 5. What would raise accuracy further
 
 - **The public data isn't the bottleneck any more.** On its own it gets close to our-data performance, and none of these methods made it add more above ~35–50% weight.
-- **Label completeness.** Label every swallow in mixed sessions (`alerts_to_review.csv` lists likely spots) and tick **Swallows** in the Review tab; those sessions then count fully for training and scoring.
+- **Label completeness.** Label every swallow in mixed sessions (`alerts_to_review.csv` lists likely spots) and add `swallow` to `fully_labelled` in that session's `Session.json`; those sessions then count fully for training and scoring.
 - **More people.** Each person is a third of the test, and P01's newest sessions show how much one person's day-to-day variation moves the score.
 
 ## Reproduce

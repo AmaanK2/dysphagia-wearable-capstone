@@ -126,7 +126,7 @@ def fully_labelled(folder, events=None):
     """(types, confirmed) for a session folder.
 
     ``Session.json`` field ``fully_labelled`` lists the event types whose every occurrence was
-    labelled. Until someone sets it in the Review tab (``confirmed`` False), a session defaults to:
+    labelled. Until it is set (``confirmed`` False), a session defaults to:
     swallows only in dry-swallow sessions, where swallowing was the task (in other sessions only
     the planned, marked swallows were labelled), and coughs, talking and throat clears wherever
     they have at least one label.
