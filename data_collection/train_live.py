@@ -96,7 +96,7 @@ def wearable_records(root):
                      if row['record_type'] == 'label' and row['start_s'] and row['end_s']]
         reviewed = [(start, end, activity) for start, end, activity, uncertain in intervals if not uncertain]
         markers = [float(row['time_s']) for row in rows if row['record_type'] == 'marker' and row['time_s']]
-        if not intervals and not markers:
+        if not intervals:  # never reviewed (often an aborted recording): skip it
             continue
         uncertain = [t for t in markers if not any(a - .5 <= t <= b + .5 for a, b, _ in reviewed)]
         mic_path = folder / 'Mic.csv'

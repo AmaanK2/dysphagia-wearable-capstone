@@ -126,6 +126,23 @@ The context model ranks windows better: with the best threshold in hindsight it 
 - **Label completeness.** Label every swallow in mixed sessions (`alerts_to_review.csv` lists likely spots) and add `swallow` to `fully_labelled` in that session's `Session.json`; those sessions then count fully for training and scoring.
 - **More people.** Each person is a third of the test, and P01's newest sessions show how much one person's day-to-day variation moves the score.
 
+## 6. Update with P04 and P05 (1 Dec 2026)
+
+Retrained and re-evaluated on 5 people: 29 labelled sessions, 255 swallows. Sessions with no reviewed labels are now skipped. Same scoring as section 4.
+
+| Model | Public weight | Nested F1 | Precision | Recall | False alerts/min | Exported model, tuned threshold |
+| --- | --- | --- | --- | --- | --- | --- |
+| Trees | 20% | 85.9 | 81.6 | 90.6 | 1.62 | |
+| Trees | 35% | 87.2 | 85.1 | 89.4 | 1.25 | 88.6 (1.22 false alerts/min) |
+| Trees | 50% | 84.2 | 81.8 | 86.7 | 1.53 | |
+| Trees + context | 20% | 87.5 | 86.0 | 89.0 | 1.16 | |
+| Trees + context | 35% | **88.8** | 87.2 | 90.6 | 1.06 | **90.0** (P 88.0, R 92.2, 1.0 false alerts/min) |
+| Trees + context | 50% | 86.3 | 84.9 | 87.8 | 1.25 | |
+
+- **35% public / 65% ours is still the best ratio,** and context now wins nested as well as tuned.
+- **Per person (context, 35%, nested F1):** P01 91.9, P02 91.9, P03 88.9, P04 65.3, P05 94.9. P05, never seen in training, transfers well.
+- **P04 is the weak spot:** 16 of 25 swallows caught and 8 false alerts. Only 3 of P04's 7 sessions are labelled; labelling P04/S01–S04 would roughly double its swallows.
+
 ## Reproduce
 
 ```sh
