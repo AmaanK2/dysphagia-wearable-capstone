@@ -1,0 +1,15 @@
+time_s,event,model_score
+2.400,swallow,0.941480
+7.300,swallow,0.943849
+13.900,swallow,0.948307
+21.100,swallow,0.926976
+29.000,swallow,0.911877
+37.700,swallow,0.938972
+47.500,swallow,0.909114
+55.800,swallow,0.849128
+63.500,talking,0.974878
+74.600,talking,0.971051
+90.500,talking,0.539473
+99.300,talking,0.982916
+113.600,talking,0.937008
+118.700,talking,0.696897

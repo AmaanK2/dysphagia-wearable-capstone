@@ -1,0 +1,16 @@
+time_s,event,model_score
+27.700,cough,0.756821
+34.000,swallow,0.880554
+44.300,swallow,0.966815
+54.800,swallow,0.918090
+68.800,swallow,0.980423
+70.000,swallow,0.930081
+76.600,swallow,0.959206
+82.300,swallow,0.927301
+83.300,swallow,0.964523
+89.100,swallow,0.900124
+96.400,swallow,0.945492
+103.600,swallow,0.925063
+111.100,swallow,0.974989
+116.800,swallow,0.893517
+117.900,swallow,0.944247

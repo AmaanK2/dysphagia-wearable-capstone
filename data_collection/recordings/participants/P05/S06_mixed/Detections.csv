@@ -1,0 +1,5 @@
+time_s,event,model_score
+4.400,swallow,0.822218
+11.000,swallow,0.950024
+16.000,swallow,0.841376
+18.500,cough,0.718517

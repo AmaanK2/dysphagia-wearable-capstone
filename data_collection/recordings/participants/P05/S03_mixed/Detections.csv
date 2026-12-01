@@ -1,0 +1,5 @@
+time_s,event,model_score
+2.400,throat_clear,0.603149
+4.800,swallow,0.820130
+6.400,throat_clear,0.941693
+7.300,talking,0.986341

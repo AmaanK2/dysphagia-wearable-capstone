@@ -1,0 +1,5 @@
+event,start_s,end_s,duration_s,peak_score
+throat_clear,2.050,2.250,0.200,0.979781
+swallow,4.450,4.550,0.100,0.833009
+throat_clear,6.050,6.450,0.400,0.941693
+talking,5.650,7.050,1.400,0.991665
